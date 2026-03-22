@@ -1,0 +1,114 @@
+/* Import 'Inter', the standard font for modern SaaS applications */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-main: #0f172a;        /* Deep Slate Background */
+  --bg-card: #1e293b;        /* Lighter Slate for Cards/Panels */
+  --bg-input: #0b1120;       /* Darkest Slate for Inputs */
+  --text-main: #f8fafc;      /* Crisp Off-White */
+  --text-muted: #94a3b8;     /* Soft Gray for secondary text */
+  --accent: #6366f1;         /* Professional Indigo/Violet */
+  --accent-hover: #4f46e5;
+  --border: #334155;         /* Subtle Borders */
+  --danger: #ef4444;         /* Red for High Risk/Logout */
+  --success: #10b981;        /* Green for Low Risk/Save */
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Reusable Layout Classes --- */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* --- Typography --- */
+h2 { font-weight: 600; font-size: 1.5rem; margin-top: 0; color: var(--text-main); }
+h3 { font-weight: 500; font-size: 1.25rem; margin-top: 0; color: var(--text-main); }
+label { font-size: 0.875rem; font-weight: 500; color: var(--text-muted); margin-bottom: 6px; display: block; }
+
+/* --- Forms & Inputs --- */
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+/* --- Buttons --- */
+button {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+}
+
+.btn-primary { background-color: var(--accent); color: white; }
+.btn-primary:hover { background-color: var(--accent-hover); }
+
+.btn-danger { background-color: transparent; border: 1px solid var(--danger); color: var(--danger); }
+.btn-danger:hover { background-color: var(--danger); color: white; }
+
+.btn-success { background-color: var(--success); color: white; }
+.btn-success:hover { filter: brightness(1.1); }
+
+.btn-secondary { background-color: transparent; border: 1px solid var(--border); color: var(--text-main); }
+.btn-secondary:hover { background-color: var(--border); }
+
+/* --- Table Styles --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+tr:hover td {
+  background-color: rgba(255, 255, 255, 0.02);
+}
